@@ -19,14 +19,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          submodules: true
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.146.7'
+          hugo-version: '0.123.8'
           extended: true
+
+      - name: Clone PaperMod theme
+        run: |
+          git clone --depth 1 --branch v8.0 https://github.com/adityatelange/hugo-PaperMod.git themes/PaperMod
+          rm -rf themes/PaperMod/.git
 
       - name: Build
         run: hugo --minify
