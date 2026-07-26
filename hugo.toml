@@ -15,16 +15,29 @@ theme = 'PaperMod'
   ShowToc = true
   TocOpen = true
 
-  # 首页显示全文而非摘要
-  homeInfoParams = 'Hi, 我是 zwwlouis。这里记录一些技术踩坑笔记。'
+  # 首页信息
+  [params.homeInfoParams]
+    Title = "Hi, 我是 zwwlouis 👋"
+    Content = "这里记录一些技术踩坑笔记。"
 
   # 不显示最后修改时间
   ShowLastMod = false
+
+  # 归档
+  ShowAllPagesInArchive = true
 
   # 代码高亮
   [params.highlight]
     style = 'monokai'
     tabWidth = 4
+
+# 文章分类法（tags）
+[taxonomies]
+  tag = "tags"
+
+# 输出
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 
 # 菜单
 [[menu.main]]
@@ -36,6 +49,11 @@ theme = 'PaperMod'
   name = 'Tags'
   url = '/tags/'
   weight = 20
+
+[[menu.main]]
+  name = 'Archives'
+  url = '/archives/'
+  weight = 25
 
 [[menu.main]]
   name = 'Search'
