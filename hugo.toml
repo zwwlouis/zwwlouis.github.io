@@ -1,0 +1,48 @@
+baseURL = 'https://zwwlouis.github.io/'
+languageCode = 'zh-cn'
+title = 'Tech Notes'
+theme = 'PaperMod'
+
+[params]
+  author = 'zwwlouis'
+  description = '技术笔记与踩坑记录'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = true
+
+  # 首页显示全文而非摘要
+  homeInfoParams = 'Hi, 我是 zwwlouis。这里记录一些技术踩坑笔记。'
+
+  # 不显示最后修改时间
+  ShowLastMod = false
+
+  # 代码高亮
+  [params.highlight]
+    style = 'monokai'
+    tabWidth = 4
+
+# 菜单
+[[menu.main]]
+  name = 'Posts'
+  url = '/posts/'
+  weight = 10
+
+[[menu.main]]
+  name = 'Tags'
+  url = '/tags/'
+  weight = 20
+
+[[menu.main]]
+  name = 'Search'
+  url = '/search/'
+  weight = 30
+
+# Markdown 配置
+[markup]
+  [markup.highlight]
+    noClasses = false
